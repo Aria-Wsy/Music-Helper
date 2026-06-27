@@ -1,0 +1,12 @@
+name: musclass
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - ffmpeg
+  - numpy
+  - scipy
+  - pip:
+      - -e ./backend[dev]
